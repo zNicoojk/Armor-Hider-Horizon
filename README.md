@@ -30,7 +30,7 @@ Armor Hider Horizon is an unofficial client-side adaptation of Armor Hider, deve
 |---|---|
 | Options → Mods → Armor Hider Horizon → Config | Open configuration |
 | F5 | Change camera perspective |
-<img width="1920" height="1009" alt="imagen" src="https://github.com/user-attachments/assets/dbff289f-a278-49bf-af08-000ef91d1c79" />
+<img width="1200" height="976" alt="imagen" src="https://github.com/user-attachments/assets/127505ee-13da-4bd5-ba59-1e426cec325e" />
 
 ## Compatibility
 
