@@ -12,6 +12,7 @@ Armor Hider Horizon is an unofficial client-side adaptation of Armor Hider, deve
 ## Download
 
 [Download the latest release](../../releases/latest)
+<img width="1920" height="1009" alt="imagen" src="https://github.com/user-attachments/assets/44a465ee-a82f-4fe1-9052-4b6be1d7ec75" />
 
 ## Features
 
@@ -29,6 +30,7 @@ Armor Hider Horizon is an unofficial client-side adaptation of Armor Hider, deve
 |---|---|
 | Options → Mods → Armor Hider Horizon → Config | Open configuration |
 | F5 | Change camera perspective |
+<img width="1920" height="1009" alt="imagen" src="https://github.com/user-attachments/assets/dbff289f-a278-49bf-af08-000ef91d1c79" />
 
 ## Compatibility
 
